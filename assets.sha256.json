@@ -1,0 +1,12 @@
+{
+  "model/ve.pt": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+  "model/s3gen.pt": "9b9ff07e60b20c136e2b1b3d7563a24604e8d2c4c267888d1ee929dd0151d2a3",
+  "model/t3_mtl23ls_v2.safetensors": "b1237586127ce98e7800a68e49938eb5092846862aabcb6e17b2fda7889a6c75",
+  "model/conds.pt": "6552d70568833628ba019c6b03459e77fe71ca197d5c560cef9411bee9d87f4e",
+  "model/grapheme_mtl_merged_expanded_v1.json": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+  "model/Cangjie5_TC.json": "7073fd9de919443ae88e0bd2449917a65fe54898a4413ed1edcc4b67f28bce8c",
+  "model/whisper-small.pt": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+  "cache/pkuseg/spacy_ontonotes.zip": "b216e7f92de7ae285aeab8feba2faa8ea8216e5995ff6fb3d391cc8356db1bfe",
+  "reference/viraj-original.mp3": "a4c37669fc3e1cb1e6d603f8120759eb15fd09eb8e2c91a4487daa387af30874",
+  "defaults.json": "459f395840e07ccf5409d484a7278c77a7fdfce8d8858eb67a87e2fc88cb008c"
+}

@@ -1,0 +1,12 @@
+{
+  "language_id": "en",
+  "seed": 611,
+  "temperature": 0.6,
+  "exaggeration": 0.25,
+  "cfg_weight": 0.5,
+  "repetition_penalty": 2.0,
+  "min_p": 0.05,
+  "top_p": 1.0,
+  "paragraph_gap_seconds": 0.42,
+  "base_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18"
+}

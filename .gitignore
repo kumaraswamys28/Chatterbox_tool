@@ -1,0 +1,16 @@
+.venv/
+python-managed/
+model/
+cache/
+tools/
+previews/
+__pycache__/
+*.pyc
+*.part
+*.log
+*.wav
+local-tools.sha256.json
+.env
+.env.*
+/script.txt
+/scripts/
